@@ -8,9 +8,9 @@
 		(title "Réplica: Fuente Buck 15V/1A")
 		(date "2026-11-02")
 		(rev "1.0")
-		(company "DCI")
+		(company "FIUBA - DCI")
 		(comment 1 "Autor: Ing. Balthazar Martín")
-		(comment 2 "Revisor: Diego Alamon")
+		(comment 2 "Docente: Diego Javier Brengi")
 		(comment 3 "Licence: CC BY 4.0")
 	)
 	(lib_symbols
@@ -3007,6 +3007,18 @@
 		(uuid "0f3c9214-5183-4591-8676-17468678beeb")
 	)
 	(rectangle
+		(start 220.345 21.59)
+		(end 257.81 27.305)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1a628860-2c69-4e57-b497-33e28e0b6a35")
+	)
+	(rectangle
 		(start 158.75 25.4)
 		(end 188.595 77.47)
 		(stroke
@@ -3030,6 +3042,30 @@
 		)
 		(uuid "569746a1-0ac2-4d8c-9977-e55835e12a03")
 	)
+	(rectangle
+		(start 38.1 19.05)
+		(end 79.375 25.4)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5a983e39-be60-4db9-945e-179fc4e88ea7")
+	)
+	(rectangle
+		(start 62.865 61.595)
+		(end 99.695 93.98)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "998f3916-94bf-4d93-a421-a9317b8d87b7")
+	)
 	(text "Rshunt"
 		(exclude_from_sim no)
 		(at 183.388 60.452 0)
@@ -3039,6 +3075,54 @@
 			)
 		)
 		(uuid "4d8433d5-6a4c-4cfe-9a59-611d9fea18e3")
+	)
+	(text "Fiduciales y Mounting Holes"
+		(exclude_from_sim no)
+		(at 81.534 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "6eee8543-7895-4910-b598-68321d583bfd")
+	)
+	(text "Tensión de Entrada: 18 V - 25 V DC"
+		(exclude_from_sim no)
+		(at 38.862 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left top)
+		)
+		(uuid "8ebb1094-2844-431a-9c62-e6f43c89e4ae")
+	)
+	(text "Corriente de Entrada Máxima DC: 1.2 A"
+		(exclude_from_sim no)
+		(at 38.862 22.606 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left top)
+		)
+		(uuid "9b0d9c55-a0ff-400e-a4fa-1a36223ad80e")
+	)
+	(text "Tensión de Salida Nominal: 15 V DC\nCorriente de Salida Nominal: 1 A"
+		(exclude_from_sim no)
+		(at 220.599 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left top)
+		)
+		(uuid "c107ff02-dd54-42f8-95ab-0b0157ec720b")
 	)
 	(text "Etapa - Control PWM"
 		(exclude_from_sim no)
@@ -3233,6 +3317,12 @@
 		(uuid "e67fc959-9bd3-4463-a291-879af16f3a36")
 	)
 	(junction
+		(at 193.04 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e914ad27-dc65-4982-b7b3-2f7ba5d4b607")
+	)
+	(junction
 		(at 152.4 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3272,7 +3362,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 30.48) (xy 199.39 30.48)
+			(xy 179.07 30.48) (xy 193.04 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3362,7 +3452,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 33.02) (xy 80.01 33.02)
+			(xy 74.93 33.02) (xy 77.47 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3422,7 +3512,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 36.83) (xy 191.77 36.83)
+			(xy 177.8 33.02) (xy 213.36 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3482,7 +3572,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 36.83) (xy 177.8 53.34)
+			(xy 177.8 33.02) (xy 177.8 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3509,16 +3599,6 @@
 			(type default)
 		)
 		(uuid "33f736eb-504e-4506-a52d-c6f57305934f")
-	)
-	(wire
-		(pts
-			(xy 191.77 33.02) (xy 199.39 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37ae6aed-7d46-4fd1-939a-12f0af09159b")
 	)
 	(wire
 		(pts
@@ -3632,16 +3712,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 36.83) (xy 191.77 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c29e1de-341f-43b1-8027-b2cac9a33720")
-	)
-	(wire
-		(pts
 			(xy 167.64 60.96) (xy 167.64 62.23)
 		)
 		(stroke
@@ -3652,7 +3722,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 36.83) (xy 90.17 36.83)
+			(xy 77.47 36.83) (xy 90.17 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3702,7 +3772,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 36.83) (xy 80.01 33.02)
+			(xy 77.47 36.83) (xy 77.47 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4072,7 +4142,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 44.45) (xy 193.04 48.26)
+			(xy 193.04 30.48) (xy 193.04 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4242,6 +4312,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 30.48) (xy 213.36 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc13a906-ca39-4d3e-8fa0-29a1eb12cfd5")
+	)
+	(wire
+		(pts
 			(xy 81.28 30.48) (xy 85.09 30.48)
 		)
 		(stroke
@@ -4331,7 +4411,7 @@
 		(uuid "ff258ebe-b6c8-4918-8e56-5c2623006abb")
 	)
 	(label "Load +"
-		(at 191.77 30.48 0)
+		(at 205.74 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4351,7 +4431,7 @@
 		(uuid "35675397-8b5c-4bfe-a7ea-7c7f90b90942")
 	)
 	(label "Load -"
-		(at 191.77 33.02 0)
+		(at 205.74 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4399,16 +4479,6 @@
 			(justify left bottom)
 		)
 		(uuid "db69f164-d11d-42bc-b9a1-a7d5dd87916a")
-	)
-	(label "Load +"
-		(at 193.04 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dcb56126-0001-4189-ab3d-601a7fc549c7")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4816,8 +4886,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 85.598 29.718 0)
+		(property "Value" "VDD"
+			(at 87.884 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4874,7 +4944,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 204.47 33.02 0)
+		(at 218.44 33.02 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4885,7 +4955,7 @@
 		(dnp no)
 		(uuid "1193dd25-e2d3-420f-824c-0721044d7bee")
 		(property "Reference" "J2"
-			(at 207.01 33.0201 0)
+			(at 220.98 33.0201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4896,7 +4966,7 @@
 			)
 		)
 		(property "Value" "Bornera_Salida"
-			(at 207.01 30.4801 0)
+			(at 220.98 30.4801 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4907,7 +4977,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 204.47 33.02 0)
+			(at 218.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4918,7 +4988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 33.02 0)
+			(at 218.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4929,7 +4999,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 204.47 33.02 0)
+			(at 218.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4956,7 +5026,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 66.04 20.32 0)
+		(at 67.31 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4967,7 +5037,7 @@
 		(fields_autoplaced yes)
 		(uuid "121e0f88-e21f-47d9-a775-996655da612a")
 		(property "Reference" "H1"
-			(at 68.58 19.0499 0)
+			(at 69.85 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4978,7 +5048,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 68.58 21.5899 0)
+			(at 69.85 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4989,7 +5059,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 66.04 20.32 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,7 +5070,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 20.32 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5011,7 +5081,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 66.04 20.32 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5022,7 +5092,7 @@
 			)
 		)
 		(property "Digikey#" ""
-			(at 66.04 20.32 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5033,7 +5103,7 @@
 			)
 		)
 		(property "Manf" ""
-			(at 66.04 20.32 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5044,7 +5114,7 @@
 			)
 		)
 		(property "Manf#" ""
-			(at 66.04 20.32 0)
+			(at 67.31 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5350,8 +5420,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 196.342 74.168 0)
+		(property "Value" "GND"
+			(at 196.342 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5543,8 +5613,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 169.418 110.998 0)
+		(property "Value" "Vref"
+			(at 171.704 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6012,7 +6082,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6e70298e-0ef6-413d-9ddb-56e824e02276")
 		(property "Reference" "#PWR01"
 			(at 81.28 34.29 0)
@@ -6026,7 +6095,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 81.28 25.4 0)
+			(at 81.28 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6082,7 +6151,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 215.9 161.29 0)
+		(at 67.31 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6093,7 +6162,7 @@
 		(fields_autoplaced yes)
 		(uuid "72d84247-35d8-4e2f-b934-626d4cb93915")
 		(property "Reference" "H4"
-			(at 218.44 160.0199 0)
+			(at 69.85 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6104,7 +6173,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 218.44 162.5599 0)
+			(at 69.85 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6115,7 +6184,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 215.9 161.29 0)
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6126,7 +6195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 161.29 0)
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6137,7 +6206,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 215.9 161.29 0)
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6148,7 +6217,7 @@
 			)
 		)
 		(property "Digikey#" ""
-			(at 215.9 161.29 0)
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6159,7 +6228,7 @@
 			)
 		)
 		(property "Manf" ""
-			(at 215.9 161.29 0)
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6170,7 +6239,7 @@
 			)
 		)
 		(property "Manf#" ""
-			(at 215.9 161.29 0)
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6191,7 +6260,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 203.2 161.29 0)
+		(at 86.36 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6202,7 +6271,7 @@
 		(fields_autoplaced yes)
 		(uuid "74a9d13b-f194-4caa-a1b1-b6fc94065d68")
 		(property "Reference" "FID3"
-			(at 205.74 160.0199 0)
+			(at 88.9 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6213,7 +6282,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 205.74 162.5599 0)
+			(at 88.9 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6224,7 +6293,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 203.2 161.29 0)
+			(at 86.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6235,7 +6304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 161.29 0)
+			(at 86.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6246,7 +6315,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 203.2 161.29 0)
+			(at 86.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6391,7 +6460,7 @@
 		(dnp no)
 		(uuid "86187e77-10ed-49cc-b41f-b522559839f8")
 		(property "Reference" "TP3"
-			(at 155.194 116.586 0)
+			(at 153.924 116.332 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6401,8 +6470,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 152.908 118.618 0)
+		(property "Value" "Sawtooth"
+			(at 153.67 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8102,8 +8171,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 179.578 29.718 0)
+		(property "Value" "Vout"
+			(at 181.61 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8160,7 +8229,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 66.04 161.29 0)
+		(at 67.31 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8171,7 +8240,7 @@
 		(fields_autoplaced yes)
 		(uuid "b1e7aefb-6c69-450e-96ec-ee1961c7e354")
 		(property "Reference" "H2"
-			(at 68.58 160.0199 0)
+			(at 69.85 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8182,7 +8251,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 68.58 162.5599 0)
+			(at 69.85 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8193,7 +8262,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 66.04 161.29 0)
+			(at 67.31 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8204,7 +8273,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 161.29 0)
+			(at 67.31 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8215,7 +8284,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 66.04 161.29 0)
+			(at 67.31 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8226,7 +8295,7 @@
 			)
 		)
 		(property "Digikey#" ""
-			(at 66.04 161.29 0)
+			(at 67.31 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8237,7 +8306,7 @@
 			)
 		)
 		(property "Manf" ""
-			(at 66.04 161.29 0)
+			(at 67.31 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8248,7 +8317,7 @@
 			)
 		)
 		(property "Manf#" ""
-			(at 66.04 161.29 0)
+			(at 67.31 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8596,8 +8665,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 111.252 95.758 0)
+		(property "Value" "PWM"
+			(at 110.998 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8684,7 +8753,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L21.6mm_W8.4mm_P8.38mm_Pulse_G"
+		(property "Footprint" "inductor:IND_RC-11"
 			(at 135.89 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8695,7 +8764,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://catalog.triadmagnetics.com/Asset/RC-11.pdf"
 			(at 135.89 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8717,7 +8786,7 @@
 				)
 			)
 		)
-		(property "Digikey#" ""
+		(property "Digikey#" " 237-1176-ND"
 			(at 135.89 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -8728,7 +8797,7 @@
 				)
 			)
 		)
-		(property "Manf" ""
+		(property "Manf" "Triad Magnetics"
 			(at 135.89 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -8739,7 +8808,7 @@
 				)
 			)
 		)
-		(property "Manf#" ""
+		(property "Manf#" "  RC-11"
 			(at 135.89 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -8882,7 +8951,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 66.04 152.4 0)
+		(at 86.36 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8893,7 +8962,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0eaee65-998c-4023-9690-eb6deb6a9a26")
 		(property "Reference" "FID1"
-			(at 68.58 151.1299 0)
+			(at 88.9 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8904,7 +8973,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 68.58 153.6699 0)
+			(at 88.9 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8915,7 +8984,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 66.04 152.4 0)
+			(at 86.36 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8926,7 +8995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 152.4 0)
+			(at 86.36 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8937,7 +9006,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 66.04 152.4 0)
+			(at 86.36 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8966,7 +9035,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d230813f-af45-43d6-b034-2f57c7d220be")
 		(property "Reference" "#PWR08"
 			(at 147.32 121.92 0)
@@ -8980,7 +9048,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 120.65 0)
+			(at 144.526 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9036,7 +9104,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 215.9 20.32 0)
+		(at 67.31 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9047,7 +9115,7 @@
 		(fields_autoplaced yes)
 		(uuid "d533bebf-b303-43c0-acdf-8620f0d8c68e")
 		(property "Reference" "H3"
-			(at 218.44 19.0499 0)
+			(at 69.85 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9058,7 +9126,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 218.44 21.5899 0)
+			(at 69.85 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9069,7 +9137,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 215.9 20.32 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9080,7 +9148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 20.32 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9091,7 +9159,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 215.9 20.32 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9102,7 +9170,7 @@
 			)
 		)
 		(property "Digikey#" ""
-			(at 215.9 20.32 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9113,7 +9181,7 @@
 			)
 		)
 		(property "Manf" ""
-			(at 215.9 20.32 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9124,7 +9192,7 @@
 			)
 		)
 		(property "Manf#" ""
-			(at 215.9 20.32 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9145,7 +9213,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 82.55 20.32 0)
+		(at 86.36 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9156,7 +9224,7 @@
 		(fields_autoplaced yes)
 		(uuid "e5122f19-a125-47ed-bf56-93b9c8c5a2ae")
 		(property "Reference" "FID2"
-			(at 85.09 19.0499 0)
+			(at 88.9 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9167,7 +9235,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 85.09 21.5899 0)
+			(at 88.9 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9178,7 +9246,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 82.55 20.32 0)
+			(at 86.36 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9189,7 +9257,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 20.32 0)
+			(at 86.36 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9200,7 +9268,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 82.55 20.32 0)
+			(at 86.36 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
